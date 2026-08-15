@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_stop_submission_abort",
+  "source_file": "utl-conditionally-stop-a-running-interactive-job-without-ending-the-sas-session.sas",
+  "source_blob_sha": "673c215984be6d19563a588e94b251abe1171877",
+  "source_commit": "daac1905487a4bc2c5f6d8331a55d4b661c05b6a",
+  "notes": "Repo's own worked example: the error case for %stop_submission. The first SET references a nonexistent dataset (WORK.MISSING), setting &syserr to a nonzero value; the macro then fires %abort cancel, and the two subsequent data steps never run. Matches the author's documented SYSERR=1012 / ABORT CANCEL log."
+}
