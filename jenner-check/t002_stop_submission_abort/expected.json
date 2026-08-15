@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-15T05:28:00Z",
+  "_captured_run_id": "r_a18e6dc3a2774190a7d8b20440182064",
+  "status": "error",
+  "exit_code": 2,
+  "log_contains": [
+    "ERROR: File WORK.MISSING.DATA does not exist.",
+    "**SYSERR=1012**",
+    "ERROR: Execution terminated by the CANCEL option of the %ABORT macro statement."
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["The data set one may be incomplete. When this step was stopped there were 0 observations and 0 variables."]}
+}

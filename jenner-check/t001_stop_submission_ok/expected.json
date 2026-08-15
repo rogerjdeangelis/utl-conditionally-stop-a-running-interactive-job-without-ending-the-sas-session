@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-15T05:28:00Z",
+  "_captured_run_id": "r_766a89d07ad54a9090a68acfd32f4958",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "**SYSERR=0**",
+    "NOTE: Wrote one (19 rows, 5 columns).",
+    "NOTE: Wrote two (19 rows, 5 columns).",
+    "NOTE: Wrote three (19 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 19 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
